@@ -1,0 +1,41 @@
+.gallery {
+  max-width: 100px;
+  margin: 0 auto;
+  margin-top: 80px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-flow: dense;
+  gap: 16px;
+
+  gap: 24px;
+}
+
+.image {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  filter: grayscale(1);
+  transition: 0, 3s;
+}
+
+.image img {
+}
+
+.image img:hover {
+  filter: grayscale(0);
+  scale: 1.2;
+}
+
+.image:first-child {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.image:nth-child(2n + 1) {
+  grid-row: span 2;
+}
+
+.image:nth-child(4n + 6) {
+  grid-column: span 2;
+  grid-row: span 2;
+}
